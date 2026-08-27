@@ -7,13 +7,12 @@
 
 import Foundation
 
-import Foundation
+// definir el promedio por pesos
+let parcial = 0.3
+let trabajo = 0.3
+let final = 0.4
 
-print("Numero 1")
-let a = Double(readLine() ?? "") ?? 0
-
-print("Numero 2")
-let b = Double(readLine() ?? "") ?? 0
-
-let suma = a + b
-print("La suma es \(suma)")
+print("Nombre del Alumno")
+let alumno = readLine() ?? ""
+print("Nota del Examen Parcial : ")
+let exaparcial = Double
